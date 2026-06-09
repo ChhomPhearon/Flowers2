@@ -11,9 +11,6 @@
 }
 
 body {
-  display: flex;
-  align-items: flex-end;
-  justify-content: center;
   min-height: 100vh;
   background-color: var(--dark-color);
   overflow: hidden;
@@ -32,8 +29,11 @@ body {
 }
 
 .flowers {
-  position: relative;
-  transform: scale(0.9);
+  position: absolute;
+  bottom: 50px;
+  left: 50%;
+  transform: translateX(-50%) scale(0.9);
+  transform-origin: bottom center;
 }
 
 .flower {
@@ -84,6 +84,20 @@ body {
     left: 50%;
     transform: rotate(20deg);
     animation: moving-flower-2 4s linear infinite;
+
+    // Pink Color Theme
+    .flower__leaf {
+      background-color: #ffb7d5;
+      background-image: linear-gradient(to top, #e05295, #ffb7d5);
+
+      &--4 {
+        background-image: linear-gradient(to top, #cc3b7a, #ffb7d5);
+      }
+    }
+    .flower__leafs::after {
+      background-color: #ff6bad;
+    }
+
     .flower__line {
       height: 60vmin;
       animation-delay: 0.6s;
@@ -112,6 +126,20 @@ body {
     left: 50%;
     transform: rotate(-15deg);
     animation: moving-flower-3 4s linear infinite;
+
+    // Violet Color Theme
+    .flower__leaf {
+      background-color: #e2b7ff;
+      background-image: linear-gradient(to top, #9452e0, #e2b7ff);
+
+      &--4 {
+        background-image: linear-gradient(to top, #7636bf, #e2b7ff);
+      }
+    }
+    .flower__leafs::after {
+      background-color: #b56bff;
+    }
+
     .flower__line {
       animation-delay: 0.9s;
       &__leaf {
@@ -134,6 +162,174 @@ body {
     }
   }
 
+  &--4 {
+    left: 50%;
+    transform: rotate(35deg);
+    animation: moving-flower-4 4s linear infinite;
+
+    // Gold/Yellow Color Theme
+    .flower__leaf {
+      background-color: #ffe5a3;
+      background-image: linear-gradient(to top, #d89f15, #ffe5a3);
+
+      &--4 {
+        background-image: linear-gradient(to top, #a5780d, #ffe5a3);
+      }
+    }
+    .flower__leafs::after {
+      background-color: #ffd46b;
+    }
+
+    .flower__line {
+      height: 55vmin;
+      animation-delay: 1.2s;
+
+      &__leaf {
+        &--1 {
+          animation: blooming-leaf-right var(--fl-speed) 2.5s backwards;
+        }
+
+        &--2 {
+          animation: blooming-leaf-right var(--fl-speed) 2.3s backwards;
+        }
+
+        &--3 {
+          animation: blooming-leaf-left var(--fl-speed) 2.1s backwards;
+        }
+
+        &--4 {
+          animation: blooming-leaf-left var(--fl-speed) 1.9s backwards;
+        }
+      }
+    }
+  }
+
+  &--5 {
+    left: 50%;
+    transform: rotate(-30deg);
+    animation: moving-flower-5 4s linear infinite;
+
+    // Crimson/Red Color Theme
+    .flower__leaf {
+      background-color: #ff9e9e;
+      background-image: linear-gradient(to top, #c92a2a, #ff9e9e);
+
+      &--4 {
+        background-image: linear-gradient(to top, #9e1c1c, #ff9e9e);
+      }
+    }
+    .flower__leafs::after {
+      background-color: #ff6b6b;
+    }
+
+    .flower__line {
+      height: 58vmin;
+      animation-delay: 1.5s;
+
+      &__leaf {
+        &--1 {
+          animation: blooming-leaf-right var(--fl-speed) 2.8s backwards;
+        }
+
+        &--2 {
+          animation: blooming-leaf-right var(--fl-speed) 2.6s backwards;
+        }
+
+        &--3 {
+          animation: blooming-leaf-left var(--fl-speed) 2.4s backwards;
+        }
+
+        &--4 {
+          animation: blooming-leaf-left var(--fl-speed) 2.2s backwards;
+        }
+      }
+    }
+  }
+
+  &--6 {
+    left: 50%;
+    transform: rotate(-8deg);
+    animation: moving-flower-6 4s linear infinite;
+
+    // Light Blue Color Theme
+    .flower__leaf {
+      background-color: #a3e2ff;
+      background-image: linear-gradient(to top, #157bd8, #a3e2ff);
+
+      &--4 {
+        background-image: linear-gradient(to top, #0b579c, #a3e2ff);
+      }
+    }
+    .flower__leafs::after {
+      background-color: #6bc7ff;
+    }
+
+    .flower__line {
+      height: 50vmin;
+      animation-delay: 1.8s;
+
+      &__leaf {
+        &--1 {
+          animation: blooming-leaf-right var(--fl-speed) 3.1s backwards;
+        }
+
+        &--2 {
+          animation: blooming-leaf-right var(--fl-speed) 2.9s backwards;
+        }
+
+        &--3 {
+          animation: blooming-leaf-left var(--fl-speed) 2.7s backwards;
+        }
+
+        &--4 {
+          animation: blooming-leaf-left var(--fl-speed) 2.5s backwards;
+        }
+      }
+    }
+  }
+
+  &--7 {
+    left: 50%;
+    transform: rotate(8deg);
+    animation: moving-flower-7 4s linear infinite;
+
+    // Peach/Orange Color Theme
+    .flower__leaf {
+      background-color: #ffd1a3;
+      background-image: linear-gradient(to top, #d86815, #ffd1a3);
+
+      &--4 {
+        background-image: linear-gradient(to top, #a84d0b, #ffd1a3);
+      }
+    }
+    .flower__leafs::after {
+      background-color: #ffad6b;
+    }
+
+    .flower__line {
+      height: 52vmin;
+      animation-delay: 2.1s;
+
+      &__leaf {
+        &--1 {
+          animation: blooming-leaf-right var(--fl-speed) 3.4s backwards;
+        }
+
+        &--2 {
+          animation: blooming-leaf-right var(--fl-speed) 3.2s backwards;
+        }
+
+        &--3 {
+          animation: blooming-leaf-left var(--fl-speed) 3.0s backwards;
+        }
+
+        &--4 {
+          animation: blooming-leaf-left var(--fl-speed) 2.8s backwards;
+        }
+      }
+    }
+  }
+
   &__leafs {
     position: relative;
     animation: blooming-flower 2s backwards;
@@ -141,7 +337,7 @@ body {
     $delay: 0.8;
     $inc: 0.3;
 
-    @for $i from 1 through 3 {
+    @for $i from 1 through 7 {
       &--#{$i} {
         $delay: $delay + $inc;
         animation-delay: #{$delay}s;
@@ -216,7 +412,8 @@ body {
       width: 60%;
       height: 60%;
       border-radius: inherit;
-      background-image: repeating-linear-gradient(
+      background-image:
+        repeating-linear-gradient(
           300deg,
           rgba(0, 0, 0, 0.03) 0px,
           rgba(0, 0, 0, 0.03) 1px,
@@ -328,7 +525,8 @@ body {
   &__line {
     height: 55vmin;
     width: 1.5vmin;
-    background-image: linear-gradient(
+    background-image:
+      linear-gradient(
         to left,
         rgb(0, 0, 0, 0.2),
         transparent,
@@ -866,11 +1064,8 @@ body {
       height: 10vmin;
       border-radius: 100% 0% 0% 100% / 100% 100% 0% 0%;
       box-shadow: inset 0 2px 1vmin hsla(184, 97%, 58%, 0.2);
-      background-image: linear-gradient(
-          to bottom left,
-          transparent,
-          var(--dark-color)
-        ),
+      background-image:
+        linear-gradient(to bottom left, transparent, var(--dark-color)),
         linear-gradient(
           to bottom right,
           #159faa 50%,
@@ -930,11 +1125,8 @@ body {
       height: 10vmin;
       border-radius: 100% 0% 0% 100% / 100% 100% 0% 0%;
       box-shadow: inset 0 2px 1vmin hsla(184, 97%, 58%, 0.2);
-      background-image: linear-gradient(
-          to bottom left,
-          transparent,
-          var(--dark-color) 98%
-        ),
+      background-image:
+        linear-gradient(to bottom left, transparent, var(--dark-color) 98%),
         linear-gradient(
           to bottom right,
           #23f0ff 45%,
@@ -1040,6 +1232,172 @@ body {
         }
       }
     }
+  }
+}
+
+// Birthday Section Styles
+.birthday-container {
+  position: fixed;
+  top: 5%;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  z-index: 100;
+  animation: fade-in-birthday 1.2s ease-in-out 1.5s both;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  width: 90%;
+  max-width: 380px;
+
+  @keyframes fade-in-birthday {
+    from {
+      opacity: 0;
+      transform: translateX(-50%) translateY(-20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+  }
+}
+
+.birthday-text {
+  font-family: "Comic Sans MS", "Trebuchet MS", cursive, sans-serif;
+  font-size: clamp(2rem, 6vw, 3.2rem);
+  font-weight: bold;
+  color: #fff;
+  text-shadow:
+    0 0 10px rgba(255, 251, 0, 0.8),
+    0 0 20px rgba(35, 240, 255, 0.6),
+    0 0 30px rgba(107, 240, 255, 0.4),
+    2px 2px 4px rgba(0, 0, 0, 0.8);
+  letter-spacing: 2px;
+  animation:
+    bounce-text 2s ease-in-out infinite,
+    glow-pulse 2s ease-in-out infinite;
+  margin: 0;
+
+  @keyframes bounce-text {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-8px);
+    }
+  }
+
+  @keyframes glow-pulse {
+    0%,
+    100% {
+      text-shadow:
+        0 0 10px rgba(255, 251, 0, 0.8),
+        0 0 20px rgba(35, 240, 255, 0.6),
+        0 0 30px rgba(107, 240, 255, 0.4),
+        2px 2px 4px rgba(0, 0, 0, 0.8);
+    }
+    50% {
+      text-shadow:
+        0 0 20px rgba(255, 251, 0, 1),
+        0 0 30px rgba(35, 240, 255, 0.8),
+        0 0 50px rgba(107, 240, 255, 0.6),
+        2px 2px 4px rgba(0, 0, 0, 0.8);
+    }
+  }
+}
+
+.birthday-image-wrapper {
+  width: 100%;
+  max-width: 320px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow:
+    0 8px 32px rgba(35, 240, 255, 0.3),
+    0 0 20px rgba(107, 240, 255, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+  border: 2px solid rgba(107, 240, 255, 0.5);
+  backdrop-filter: blur(4px);
+}
+
+.birthday-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  animation: float-image 3s ease-in-out infinite;
+
+  @keyframes float-image {
+    0%,
+    100% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-6px);
+    }
+  }
+}
+
+// Mobile Responsiveness
+@media (max-width: 768px) {
+  body {
+    padding: 20px 0px;
+  }
+
+  .flowers {
+    transform: translateX(-50%) scale(0.85);
+  }
+
+  .birthday-container {
+    top: 4%;
+    gap: 1rem;
+    max-width: 280px;
+  }
+
+  .birthday-text {
+    font-size: clamp(1.8rem, 5vw, 2.5rem);
+    letter-spacing: 1px;
+  }
+
+  .birthday-image-wrapper {
+    max-width: 260px;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 10px 0px;
+  }
+
+  .flowers {
+    transform: translateX(-50%) scale(0.8);
+    bottom: 8vmin;
+  }
+
+  .birthday-container {
+    top: 3%;
+    gap: 0.8rem;
+    width: 95%;
+    max-width: 220px;
+  }
+
+  .birthday-text {
+    font-size: clamp(1.4rem, 4vw, 1.8rem);
+    letter-spacing: 0.5px;
+  }
+
+  .birthday-image-wrapper {
+    max-width: 200px;
+    border-radius: 15px;
+  }
+
+  .birthday-image {
+    border-radius: 15px;
+  }
+
+  .night {
+    filter: blur(0.05vmin);
   }
 }
 
@@ -1295,6 +1653,50 @@ body {
 
   50% {
     transform: rotate(-20deg) rotateY(-10deg);
+  }
+}
+
+@keyframes moving-flower-4 {
+  0%,
+  100% {
+    transform: rotate(35deg);
+  }
+
+  50% {
+    transform: rotate(31deg) rotateY(-5deg);
+  }
+}
+
+@keyframes moving-flower-5 {
+  0%,
+  100% {
+    transform: rotate(-30deg);
+  }
+
+  50% {
+    transform: rotate(-34deg) rotateY(5deg);
+  }
+}
+
+@keyframes moving-flower-6 {
+  0%,
+  100% {
+    transform: rotate(-8deg);
+  }
+
+  50% {
+    transform: rotate(-11deg);
+  }
+}
+
+@keyframes moving-flower-7 {
+  0%,
+  100% {
+    transform: rotate(8deg);
+  }
+
+  50% {
+    transform: rotate(11deg) rotateY(-5deg);
   }
 }
 
